@@ -21,7 +21,7 @@ Issue 9 lahendus:
 
 Issue 10 lahendus:
 
-Issue 11 lahendus:
+Issue 11 lahendus: Kuna Wordpressil tekib RSS feed automaatselt, siis feedi eraldi luua polnud vaja. Lisasin footerisse RSS logo ning panin talle külge viite meie lehe RSS lingile.
 
 Issue 12 lahendus:Sitemapi loomiseks tõmbasin plugina Yoast SEO, mis loob kiirelt ise lehe sisust sitemapi. Meie lehe sitemap on kättesaadav aadressil: https://pandaveeb.eu/sitemap_index.xml
 
