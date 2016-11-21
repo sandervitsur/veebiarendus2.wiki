@@ -27,7 +27,7 @@ Issue 12 lahendus:Sitemapi loomiseks tõmbasin plugina Yoast SEO, mis loob kiire
 
 Issue 13 lahendus:
 
-Issue 14 lahendus:
+Issue 14 lahendus: Valisime teemaks Integrali, mis sobib suurepäraselt igale seadmele.
 
 Issue 15 lahendus:
 
