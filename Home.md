@@ -31,7 +31,7 @@ Issue 14 lahendus:
 
 Issue 15 lahendus:
 
-Issue 16 lahendus:
+Issue 16 lahendus: Faviconi lisamiseks installisin plugini Favicon RealFaviconGenerator. Mis tegi ise sisestatud pildist faviconi ning lisas selle.
 
 Issue 17 lahendus:
 
