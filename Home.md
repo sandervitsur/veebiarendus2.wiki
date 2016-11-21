@@ -5,7 +5,7 @@ Admini lehele lisasin parooli. Veebimajutuse lehel on võimalik teha parooliga k
 
 Issue 2 lahendus:
 
-Issue 3 lahendus:
+Issue 3 lahendus: Paigaldasin plugina Post Reading Time, plugin genereeris mulle lühikese PHP jupi, mille lisasin post.php faili ning category.php faili.
 
 Issue 4 lahendus:
 
