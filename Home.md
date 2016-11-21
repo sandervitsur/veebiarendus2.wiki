@@ -11,7 +11,7 @@ Issue 4 lahendus:
 
 Issue 5 lahendus: Lehe kontaktivormile reCAPTCHA saamiseks registreerisin domeeni google reCAPTCHA lehel, vastutasuks sain site key ja secret key. Kontakti plugina Contact Form 7 abil sain sisestada saadud võtmed pluginasse, ning vastu genereeriti koodijupp, mille pidin lisama vormi. 
 
-Issue 6 lahendus:
+Issue 6 lahendus: Google analytics on lisatud skriptina headeri sisse, et toimiks iga alamlehe peal. Selleks tõmbasin Insert Headers and Footers plugina.
 
 Issue 7 lahendus:
 
