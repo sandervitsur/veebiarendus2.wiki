@@ -13,6 +13,26 @@ Issue 5 lahendus: Lehe kontaktivormile reCAPTCHA saamiseks registreerisin domeen
 
 Issue 6 lahendus: Google analytics on lisatud skriptina headeri sisse, et toimiks iga alamlehe peal. Selleks tõmbasin Insert Headers and Footers plugina.
 
-Issue 7 lahendus:
+Issue 7 lahendus: Et luua iseseisev menüü alamlehele, lõin erinevad paged, mis kõik on osa menüüst. Kui olin menüü loonud, tõmbasin plugina Display Widgets, mis laseb väga lihtsalt varjata valitud lehtedelt menüüd. Seega valisin ainult sobiva lehe ning lisasin menüü ainult sinna.
 
 Issue 8 lahendus: Galerii tarvis sai installitud plugin WondderPluginSlider mis võimaldas lihtsasti luua galerii erinevate settingutega, lõpuks andis lingi mis galerii page alla oli ainult postitada vaja ning galerii toimib, ka nutitelefonis.
+
+Issue 9 lahendus:
+
+Issue 10 lahendus:
+
+Issue 11 lahendus:
+
+Issue 12 lahendus:Sitemapi loomiseks tõmbasin plugina Yoast SEO, mis loob kiirelt ise lehe sisust sitemapi. Meie lehe sitemap on kättesaadav aadressil: https://pandaveeb.eu/sitemap_index.xml
+
+Issue 13 lahendus:
+
+Issue 14 lahendus:
+
+Issue 15 lahendus:
+
+Issue 16 lahendus:
+
+Issue 17 lahendus:
+
+Issue 18 lahendus:
