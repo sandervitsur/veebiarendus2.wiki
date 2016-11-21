@@ -15,4 +15,4 @@ Issue 6 lahendus:
 
 Issue 7 lahendus:
 
-Issue 8 lahendus:
+Issue 8 lahendus: Galerii tarvis sai installitud plugin WondderPluginSlider mis võimaldas lihtsasti luua galerii erinevate settingutega, lõpuks andis lingi mis galerii page alla oli ainult postitada vaja ning galerii toimib, ka nutitelefonis.
