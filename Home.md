@@ -7,7 +7,7 @@ Issue 2 lahendus:
 
 Issue 3 lahendus: Paigaldasin plugina Post Reading Time, plugin genereeris mulle lühikese PHP jupi, mille lisasin post.php faili ning category.php faili.
 
-Issue 4 lahendus:
+Issue 4 lahendus:Kommentaaride lisamiseks paigaldasime veebilehele plugina nimega DISQUS. Tuli registreerida lehekülg nende kodulehel, ning edasi tegi plugin kõik ise. 
 
 Issue 5 lahendus: Lehe kontaktivormile reCAPTCHA saamiseks registreerisin domeeni google reCAPTCHA lehel, vastutasuks sain site key ja secret key. Kontakti plugina Contact Form 7 abil sain sisestada saadud võtmed pluginasse, ning vastu genereeriti koodijupp, mille pidin lisama vormi. 
 
