@@ -25,7 +25,7 @@ Issue 11 lahendus: Kuna Wordpressil tekib RSS feed automaatselt, siis feedi eral
 
 Issue 12 lahendus:Sitemapi loomiseks tõmbasin plugina Yoast SEO, mis loob kiirelt ise lehe sisust sitemapi. Meie lehe sitemap on kättesaadav aadressil: https://pandaveeb.eu/sitemap_index.xml
 
-Issue 13 lahendus:
+Issue 13 lahendus:Backup and Restore Dropbox pluginaga võimaldatud backupi tegemine kas dropboxi pilveteenusesse või kohalikule kettale.
 
 Issue 14 lahendus: Valisime teemaks Integrali, mis sobib suurepäraselt igale seadmele.
 
