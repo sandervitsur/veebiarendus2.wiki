@@ -17,7 +17,7 @@ Issue 7 lahendus: Et luua iseseisev menüü alamlehele, lõin erinevad paged, mi
 
 Issue 8 lahendus: Galerii tarvis sai installitud plugin WondderPluginSlider mis võimaldas lihtsasti luua galerii erinevate settingutega, lõpuks andis lingi mis galerii page alla oli ainult postitada vaja ning galerii toimib, ka nutitelefonis.
 
-Issue 9 lahendus:
+Issue 9 lahendus: 404 page said muudetud erilisemaks, lisatud pilt, tekst ja facebooki-twitteri lingid. kõike plugini abiga.
 
 Issue 10 lahendus:
 
