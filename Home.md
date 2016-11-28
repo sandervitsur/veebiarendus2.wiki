@@ -3,7 +3,7 @@ Welcome to the veebiarendus2 wiki!
 Issue 1 lahendus: Veebimajutusest sai peale pandud ssl sertifikaat, mille sai majutaja Veebimajutus poolt tasuta ning wordpressis lisasin aadressibaarile https alguse.
 Admini lehele lisasin parooli. Veebimajutuse lehel on võimalik teha parooliga katalooge.. wp-admin-i leht sai parooli.
 
-Issue 2 lahendus:
+Issue 2 lahendus:Tegime Saksa autosi tutvustava sisuga lehe
 
 Issue 3 lahendus: Paigaldasin plugina Post Reading Time, plugin genereeris mulle lühikese PHP jupi, mille lisasin post.php faili ning category.php faili.
 
@@ -19,17 +19,17 @@ Issue 8 lahendus: Galerii tarvis sai installitud plugin WondderPluginSlider mis 
 
 Issue 9 lahendus: 404 page said muudetud erilisemaks, lisatud pilt, tekst ja facebooki-twitteri lingid. kõike plugini abiga.
 
-Issue 10 lahendus:
+Issue 10 lahendus:WP google search pluginaga on lisatud otsingumootor, ühendamiseks oli vaja ühendada plugin google-ga ja sealt saada secret key.
 
 Issue 11 lahendus: Kuna Wordpressil tekib RSS feed automaatselt, siis feedi eraldi luua polnud vaja. Lisasin footerisse RSS logo ning panin talle külge viite meie lehe RSS lingile.
 
 Issue 12 lahendus:Sitemapi loomiseks tõmbasin plugina Yoast SEO, mis loob kiirelt ise lehe sisust sitemapi. Meie lehe sitemap on kättesaadav aadressil: https://pandaveeb.eu/sitemap_index.xml
 
-Issue 13 lahendus:Backup and Restore Dropbox pluginaga võimaldatud backupi tegemine kas dropboxi pilveteenusesse või kohalikule kettale.
+Issue 13 lahendus:Pildid on kohanduvad plugina WonderPluginSlider abiga.
 
 Issue 14 lahendus: Valisime teemaks Integrali, mis sobib suurepäraselt igale seadmele.
 
-Issue 15 lahendus:
+Issue 15 lahendus:Backup and Restore Dropbox pluginaga võimaldatud backupi tegemine kas dropboxi pilveteenusesse või kohalikule kettale.
 
 Issue 16 lahendus: Faviconi lisamiseks installisin plugini Favicon RealFaviconGenerator. Mis tegi ise sisestatud pildist faviconi ning lisas selle.
 
