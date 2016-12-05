@@ -35,4 +35,4 @@ Issue 16 lahendus: Faviconi lisamiseks installisin plugini Favicon RealFaviconGe
 
 Issue 17 lahendus:
 
-Issue 18 lahendus:
+Issue 18 lahendus: Siin samas olemas 
